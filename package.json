@@ -1,0 +1,23 @@
+{
+  "name": "psa-audit-hub",
+  "version": "4.0.0",
+  "description": "PSA Audit Hub — Quality Management System, backed by Neon (PostgreSQL).",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node --test tests/chat.test.mjs tests/reference.test.mjs tests/forms.test.mjs tests/disputes.test.mjs tests/roles.test.mjs tests/admin-levels.test.mjs tests/help-chat.test.mjs tests/dashboard-data.test.mjs tests/form-import.test.mjs tests/combo-graphs.test.mjs tests/fit-tables.test.mjs tests/registration-import.test.mjs tests/features.test.mjs tests/dashboard-oneline.test.mjs tests/navigation-race.test.mjs tests/assets.test.mjs tests/db-startup.test.mjs",
+    "build:schema": "node scripts/build-schema.mjs",
+    "db:check": "node --env-file=.env scripts/db-check.mjs",
+    "build:assets": "node scripts/build-assets.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "tailwindcss": "^3.4.17"
+  }
+}
